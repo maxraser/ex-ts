@@ -28,8 +28,7 @@ export function addingStringsWithTypes(
  * - The age param should be a number
  * - The correct return type
  */
-export function addTheRequiredTypes(
-) /** Return type ? */ {
+export function addTheRequiredTypes(user: string, age: number): number {
   // The purpose of this function is not important, you just have to complete the types
   return user.length * age;
 }
