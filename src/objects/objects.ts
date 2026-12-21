@@ -27,8 +27,8 @@ export type User2 = {
 export function returnObjects(): [User1, User2] {
   return [
     {
-      first_name: "",
-      last_name: "",
+      first_name: "toto",
+      last_name: "tutu",
     },
     {
       first_name: "",
