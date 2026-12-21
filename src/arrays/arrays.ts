@@ -33,5 +33,11 @@ export function filterStringByLength(
 }
 
 export function getOnlyTheLowercaseLettersOfTheString(string: string): string {
-  // Write your code here
+  let result: string = "";
+  for (let i = 0; i < string.length; i++) {
+    if (string[i] === string[i].toLocaleLowerCase()) {
+      result += string[i];
+    }
+  }
+  return result;
 }
