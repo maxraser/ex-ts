@@ -23,7 +23,13 @@ export function filterStringByLength(
   minLength: number,
   maxLength: number,
 ): string[] | [] {
-  // Write your code here
+  const result: string[] = [];
+  for (let i = 0; i < array.length; i++) {
+    if (array[i].length >= minLength && array[i].length <= maxLength) {
+      result.push(array[i]);
+    }
+  }
+  return result;
 }
 
 export function getOnlyTheLowercaseLettersOfTheString(string: string): string {
