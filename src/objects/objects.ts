@@ -25,9 +25,17 @@ export type User2 = {
  * Event better, your editor can generate all missing fields of the object if you use the right shortcut.
  */
 export function returnObjects(): [User1, User2] {
-  // Write your code here
+  return [
+    {
+      first_name: "",
+      last_name: "",
+    },
+    {
+      first_name: "",
+      last_name: "",
+    },
+  ];
 }
-
 /**
  * Create a new user type with more detailed information :
  * - A field for the username of type string
