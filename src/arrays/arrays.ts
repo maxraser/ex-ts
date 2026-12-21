@@ -11,7 +11,11 @@ export function removeNumbersBelowThreshold(
   array: number[],
   threshold: number,
 ): number[] | [] {
-  // Write your code here
+  const result: number[] = [];
+  for (let i = 0; i < array.length; i++) {
+    result.push(array[i]);
+  }
+  return result;
 }
 
 export function filterStringByLength(
