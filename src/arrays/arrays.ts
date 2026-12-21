@@ -13,7 +13,7 @@ export function removeNumbersBelowThreshold(
 ): number[] | [] {
   const result: number[] = [];
   for (let i = 0; i < array.length; i++) {
-    result.push(array[i]);
+    if (array[i] >= threshold) result.push(array[i]);
   }
   return result;
 }
